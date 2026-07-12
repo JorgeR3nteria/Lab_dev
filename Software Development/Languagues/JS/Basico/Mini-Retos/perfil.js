@@ -1,0 +1,11 @@
+let nombre="Jorge Hernández";
+let edad=28;
+let ciudad="Cali";
+let programming_language="JavaScript";
+console.log("==== Mi perfil ====");
+console.log("Nombre: "+nombre);
+console.log("Edad: "+edad);
+console.log("Ciudad: "+ciudad);
+console.log("Lenguaje de programación favorito: "+programming_language);
+console.log("Meta: Convertirme en desarrollador profesional.");
+console.log("====================================");
