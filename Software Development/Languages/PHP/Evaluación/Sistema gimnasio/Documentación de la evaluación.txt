@@ -1,0 +1,42 @@
+Requerimiento del cliente
+
+Hola Jorge.
+Soy Carolina, administradora de un gimnasio.
+Actualmente el proceso de inscripción lo hacemos en papel y queremos un programa sencillo para usar desde la consola mientras desarrollamos el sistema definitivo. Necesitamos registrar a un cliente y determinar inmediatamente si puede acceder a una promoción especial.
+
+📌 Información que debe solicitar el programa
+
+Mediante readline(), solicita:
+Nombre del cliente.
+Edad.
+Tiempo de membresía (en meses).
+Si tiene membresía Premium (si o no).
+
+📌 Reglas del negocio
+
+El cliente obtiene la promoción si se cumple al menos uno de estos casos:
+Caso 1
+Tiene 18 años o más.
+Y posee membresía Premium.
+Caso 2
+Tiene 12 meses o más de antigüedad.
+
+📌 Si obtiene la promoción, mostrar un mensaje similar a:
+
+¡Felicitaciones Jorge!
+Has obtenido la promoción especial del gimnasio.
+
+📌 Si no obtiene la promoción, mostrar un mensaje similar a:
+
+Gracias por registrarte.
+Por el momento no aplicas para la promoción.
+
+📄 Resumen final
+Al finalizar, muestra un resumen como este:
+
+----------- RESUMEN -----------
+Nombre: Jorge
+Edad: 28
+Antigüedad: 15 meses
+Premium: Sí
+Resultado: Promoción aprobada
