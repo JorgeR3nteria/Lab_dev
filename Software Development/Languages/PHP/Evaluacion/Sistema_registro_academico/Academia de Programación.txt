@@ -1,0 +1,120 @@
+Cliente: Academia de Programación
+
+El cliente solicita:
+
+"Tenemos una pequeña academia de cursos de programación. Actualmente registramos a nuestros estudiantes manualmente y queremos digitalizar parte del proceso. Necesitamos un programa PHP que permita registrar la información de un estudiante y mostrar un resumen de su inscripción."
+
+1️⃣ Información del estudiante
+
+Utiliza readline() para solicitar:
+
+Nombre
+Edad
+Curso elegido
+Nivel del curso
+2️⃣ Cursos disponibles
+
+Crea un array:
+
+PHP
+Python
+JavaScript
+HTML
+CSS
+
+Utiliza foreach para mostrarlos todos antes de preguntarle al usuario qué curso quiere.
+
+Debe ocurrir:
+
+Cursos disponibles:
+
+PHP
+Python
+JavaScript
+HTML
+CSS
+
+¿Cuál curso desea tomar?
+
+No debes preguntar el curso dentro del foreach.
+
+3️⃣ Nivel del curso
+
+El usuario debe introducir:
+
+B = Básico
+I = Intermedio
+A = Avanzado
+
+Utiliza match para convertir la opción.
+
+Por ejemplo:
+
+I
+
+debe convertirse en:
+
+Intermedio
+
+Si introduce algo diferente:
+
+Nivel desconocido
+
+Consejo: puedes utilizar strtoupper() para aceptar tanto b como B.
+
+4️⃣ Edad
+
+Si:
+
+Edad >= 18
+
+mostrar:
+
+Puede inscribirse directamente.
+
+Si:
+
+Edad < 18
+
+mostrar:
+
+Debe asistir acompañado por un acudiente.
+5️⃣ Estado de inscripción
+
+Aquí quiero que recuerdes precisamente la duda que acabamos de resolver.
+
+Utiliza ternario.
+
+Si:
+
+Curso == PHP
+
+el resultado debe guardarse como:
+
+Inscripción prioritaria
+
+Si es cualquier otro curso:
+
+Inscripción normal
+
+Por ejemplo, conceptualmente:
+
+$estadoInscripcion = ...
+
+No tienes que imprimirlo inmediatamente.
+
+Guárdalo para utilizarlo posteriormente en el resumen.
+
+6️⃣ Resumen final
+
+Debe mostrarse una sola vez, al final:
+
+========== RESUMEN ==========
+
+Nombre: Jorge
+Edad: 28
+Curso: PHP
+Nivel: Intermedio
+Estado: Inscripción prioritaria
+
+=============================
