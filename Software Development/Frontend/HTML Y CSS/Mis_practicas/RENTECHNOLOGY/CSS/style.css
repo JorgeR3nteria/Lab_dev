@@ -1,0 +1,233 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #0F172B;
+}
+/* MENU DE NAVEGACIÓN */
+#men_nav{
+  display: flex;
+  justify-content: space-evenly;
+  padding: 0.3rem 0.8rem;
+}
+#logo{
+  max-width: 16rem;
+  height: auto;
+  object-fit: contain;
+}
+#men_nav ul{
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 2rem;
+}
+#men_nav ul a{
+  color: #E9ECEF;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 3vw, 1.2rem);
+  font-weight: bold;
+}
+.hero-principal{
+  max-width: 100rem;
+  margin: 0 auto;
+  padding: 1.6rem 0.3rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+#titulo_principal{
+  color: #E9ECEF;
+  font-weight: bold;
+  font-size: clamp(1.4rem, 5vw, 3.4rem);
+  text-transform: uppercase;
+  width: 42%;
+  padding: 0.4em 0.3em;
+  text-align: center;
+}
+#subtitulo{
+  font-size: clamp(1.4rem, 5vw, 2rem);
+  text-align: justify;
+  width: 58%;
+  color: #b9c7e8;
+  font-style: italic;
+  padding: 2.6em 1.3em;
+}
+.hero-botones{
+  display: grid;
+  grid-template-rows: repeat(2,minmax(0,1fr));
+  gap: 16%;
+  margin-left: 50rem;
+  margin-top: -9rem;
+}
+
+.btn-inicio{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.2em 6em;
+  border-radius: 20px;
+  background-color: #43f529;
+  color: #344454;
+  font-size: clamp(1rem, 4vw, 1rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+  text-decoration: none;
+}
+.btn-inicio:hover {
+  background: #19d98a;
+  box-shadow: 0 8px 22px rgb(22 230 160 / 30%);
+  transform: translateY(-3px);
+}
+.btn-inicio:active {
+  transform: translateY(0) scale(0.98);
+}
+.hero__boton:focus-visible {
+  outline: 3px solid #b9c7e8;
+  outline-offset: 4px;
+}
+
+/* Sección Servicios */
+#servicios{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.info-servicios{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 5px;
+}
+.iconos{
+  max-width: 3rem;
+  max-height: auto;
+}
+.info{
+  font-size: 1em;
+  color:#19d98a;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+.intro-servicios{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.titulo{
+  width: 16em;
+  color: #F5F4F0;
+  font-size: 2.2rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+.parrafo-servicios{
+  max-width: 40em;
+  text-align: center;
+  margin: 1%;
+  color: #b9c7e8;
+  font-size: 1.6em;
+}
+.iconos-info{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rem;
+  margin: 0;
+}
+.iconos{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 1.6em;
+  object-fit: contain;
+}
+.parrafo-whatsapp, .parrafo-localizacion, .parrafo-correo{
+  margin: 0;
+  white-space: nowrap;
+  margin: 0 0.6em;
+}
+.parrafo-whatsapp{
+  color: #43f529;
+  text-transform: capitalize;
+}
+.parrafo-localizacion{
+  color: #b9c7e8;
+  text-transform: capitalize;
+}
+.parrafo-correo{
+  color: #113DC0;
+}
+.icono-localizacion{
+  filter: invert(82%) sepia(15%) saturate(500%)
+          hue-rotate(190deg) brightness(96%) contrast(93%);
+}
+.card-servicios{
+  width: min(100% - 1rem, 90rem);
+  margin: 1.6rem auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 3rem;
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1%; 
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+}
+.img-servicios{
+  max-width: 5em;
+  object-fit: contain;
+}
+.txt-informativo{
+  max-width: 17em;
+  font-style: oblique;
+  color: #b9c7e8;
+}
+.titulo-servicio{
+  color: #113DC0;
+  text-transform: uppercase;
+  width: 18rem;
+}
+.titulo-tarifa{
+  color: #F5F4F0;
+  text-transform: uppercase;
+}
+.precio{
+  color: #19d98a;
+}
+.categorias-tarifas{
+  display: flex;
+  flex-wrap: wrap;
+  width: 90rem;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0 2em;
+}
+.categorias-tarifas a{
+  text-decoration: none;
+  padding: 0 0.2rem;
+  color: #b9c7e8;
+  text-transform: capitalize;
+  font-size: 1.3em;
+}
+.tarifas{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.tarifas h2{
+  color: #E9ECEF;
+  text-align: center;
+  text-transform: capitalize;
+}
